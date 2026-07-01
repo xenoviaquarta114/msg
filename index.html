@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk Kamu</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="decorations">
+        <div class="decor decor-1"></div>
+        <div class="decor decor-2"></div>
+        <div class="decor decor-3"></div>
+        <div class="decor decor-4"></div>
+        <div class="decor decor-5"></div>
+        <div class="decor decor-6"></div>
+    </div>
+    
+    <div class="container">
+        <!-- Envelope View -->
+        <div id="envelope-view" class="view active">
+            <h1 class="title">Ada pesan buat kamu...</h1>
+            <div class="envelope-wrapper" onclick="openEnvelope()">
+                <div class="envelope">
+                    <div class="flap"></div>
+                    <div class="pocket"></div>
+                    <div class="letter-preview">
+                        <div class="heart">✉️</div>
+                    </div>
+                </div>
+            </div>
+            <p class="instruction">Klik amplopnya ya</p>
+        </div>
+
+        <!-- Canvas/Letter View -->
+        <div id="letter-view" class="view">
+            <div class="canvas" onclick="handleCanvasClick(event)" style="cursor: pointer;" title="Klik kiri untuk kembali, kanan untuk lanjut">
+                <h3 id="top-text" class="top-text hidden"></h3>
+                <div class="gif-container">
+                    <img id="message-gif" src="" alt="Sticker">
+                    <video id="message-video" src="" autoplay loop muted playsinline class="hidden"></video>
+                </div>
+                <div class="text-box">
+                    <p id="message-text" class="message-text"></p>
+                </div>
+            </div>
+            <div class="controls-text">
+                <span id="prev-btn" onclick="prevPage()" class="text-btn hidden">Previous Page</span>
+                <span id="next-btn" onclick="nextPage()" class="text-btn">Next Page</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
